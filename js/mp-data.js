@@ -5505,7 +5505,7 @@ parliament: "Youth Parliament Ghana",
     constituency: "Okaikwei North Constituency",
     region: "Greater Accra",
     parliament: "Youth Parliament Ghana",
-    status: "revoked",
+    status: "inactive",
     revocationReason: "Position reassigned following constituency record rectification",
 
     education:
@@ -10567,7 +10567,7 @@ parliament: "Youth Parliament Ghana",
     professionalExperience: "Teacher, Future Hope Academy, Moree Junction, October 2023–August 2024; Teaching Assistant, Commonwealth Preparatory School, Yamoransa, September–December 2025; Environmental Protection Authority Intern, one month; Financial Secretary, Commonwealth Preparatory School.",
     focusAreas: "Youth Empowerment, Education, Geological Engineering, Environmental Protection, Sustainability, Mentorship, Career Guidance, Skills Development, Leadership Development, Financial Accountability and Community Development",
     slogan: "Empowering Students. Creating Opportunities.",
-    image: "images/kwakwah-benjamin.webp",
+    image: "images/kwakwah-benjamin.jpeg",
     email: "benjaminkwakwah12@gmail.com",
     phone: "0246529615 / 0509506530",
     website: "https://benjaminkwakwah.netlify.app",
@@ -10719,7 +10719,7 @@ parliament: "Youth Parliament Ghana",
     linkedin: "#",
     tiktok: "#"
 },
-  {
+{
     id: "mp213",
     name: "DONKOR ESSIAM MESHACK",
     position: "Member of Parliament",
@@ -10839,7 +10839,54 @@ parliament: "Youth Parliament Ghana",
     linkedin: "#",
     tiktok: "#"
 },
+  {
+    id: "mp215",
+    name: "ABANGA ATENEE",
+    position: "Member of Parliament",
+    constituency: "Asunafo South",
+    region: "Ahafo",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
 
+    education: "Medical student at Kwame Nkrumah University of Science and Technology (KNUST), pursuing Human Biology.",
+    profession: "Medical Student",
+    experience: "School Prefect, Class President, voluntary community teacher, and participant in community environmental sanitation activities.",
+
+    biography: "Abanga Atenee hails from Oseikrom in the Asunafo South District of the Ahafo Region. Raised in a farming family, he developed values of hard work, discipline, perseverance and determination. He distinguished himself academically, emerging as the best-performing BECE candidate in his school and topping his circuit. At senior high school, he overcame a longstanding academic challenge and graduated with eight distinctions (8As). He was also a member of his school's National Science and Maths Quiz team. His leadership journey includes serving as School Prefect and Class President at the university level. He is currently a medical student at KNUST, pursuing Human Biology, and serves as a Member of Parliament representing the Asunafo South Constituency under Youth Parliament Ghana. Beyond academics and parliamentary service, he has contributed to community development through voluntary teaching, communal clean-up exercises, roadside clearing and environmental sanitation activities. His journey reflects his commitment to education, youth empowerment, leadership and community development.",
+
+    vision: "To promote youth empowerment, quality education, community development and meaningful youth participation in governance.",
+
+    plans: "To encourage educational opportunities for young people, promote civic awareness, support community sanitation initiatives and strengthen youth representation in decision-making.",
+
+    contribution: "Contributed to community education through voluntary teaching and participated in communal clean-up exercises, roadside clearing and environmental sanitation activities.",
+
+    currentActivities: "Pursuing Human Biology at KNUST and serving as a Member of Parliament under Youth Parliament Ghana.",
+
+    leadershipExperience: "Served as School Prefect during junior high school and Class President at the university level. Also participated in his senior high school's National Science and Maths Quiz team.",
+
+    professionalExperience: "Voluntary teaching and community development activities.",
+
+    focusAreas: [
+        "Youth Empowerment",
+        "Education",
+        "Healthcare",
+        "Community Development",
+        "Environmental Sanitation",
+        "Youth Participation in Governance"
+    ],
+
+    slogan: "Education, Leadership and Community Development",
+
+    image: "images/abanga-atenee.jpeg",
+    email: "aa0597923313@gmail.com",
+    phone: "0597923313",
+    website: "#",
+    facebook: "#",
+    twitter: "#",
+    instagram: "#",
+    linkedin: "#",
+    tiktok: "#"
+},
 
 
 ];
